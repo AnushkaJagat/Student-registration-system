@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration System</title>
+    <link rel="stylesheet" href="/Assignment - 1 SRS/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+    <header>
+        <h1> STUDENT REGISTRATION FORM </h1>
+        <p> This system allows users to register student details, view stored records 
+            and manage data efficiently with options to edit and delete entries.</p>
+    </header>
+
+    <main class = container>
+
+        <!-- FORM -->
+        <form id="studentForm">
+
+            <h2>Registration Form </h2>
+
+            <input type="text" id="name" placeholder="Student Name" required>
+            <input type="text" id="studentId" placeholder="Student ID" required>
+            <input type="text" id="email" placeholder="Email ID" required>
+            <input type="text" id="contact" placeholder="contact number" required>
+
+            <button type="submit">Add Student</button>
+
+
+        </form>
+        
+        <!-- DISPLAY -->
+         <section class="records">
+            <h2>Registered Students</h2>
+            <div class="table-container" id="tableContainer">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>ID</th>
+                            <th>Email</th>
+                            <th>Contact</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="studentTable"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    
+    <script src="/Assignment - 1 SRS/app.js"></script>
+    
+</body>
+</html>
